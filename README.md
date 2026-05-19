@@ -1,51 +1,69 @@
+<div align="center">
+
+<img src="docs/welcome.png" alt="html-up welcome" width="720" />
+
 # html-up
 
-面向 AI 时代的 HTML 所见即所得编辑器。粘贴 AI 生成的 HTML 即可可视化编辑，或从零开始创作，享受 Typora 风格的实时渲染体验。
+**面向 AI 时代的 HTML 所见即所得编辑器**
 
-> The WYSIWYG HTML editor for the AI era. Paste AI-generated HTML and edit it visually, or create from scratch with Typora-style live rendering.
+粘贴 AI 生成的 HTML 即可可视化编辑，或从零开始创作，享受 Typora 风格的实时渲染体验。
+
+The WYSIWYG HTML editor for the AI era. Paste AI-generated HTML and edit visually, or create from scratch with Typora-style live rendering.
+
+</div>
+
+---
 
 ## Features
 
-- **Typora-style Editing** — 编写 HTML 代码，实时渲染预览。点击编辑，失焦即渲染
-- **Visual-first Mode** — 默认可视编辑，支持富文本格式化（加粗、斜体、标题、对齐等），点击 `</>` 切换源码模式
-- **Smart Paste** — 粘贴来自 Claude / ChatGPT 的完整 HTML，自动拆分为可编辑的块
-- **AI Snippet Library** — 输入 `/` 快速插入对比卡片、时间线、看板、手风琴等 18 种 AI 模式组件，支持直接增删子项
-- **Style Presets** — 6 种块级样式预设（Modern / Dark / Glass / Colorful 等），支持自定义覆盖
-- **Attribute Panel** — 点击任意渲染元素，可视化编辑 class、id、style 等属性
-- **CDN Resources** — 一键引入外部 CSS/JS 资源
-- **i18n** — 中英文界面切换
-- **Export** — 导出为完整 HTML 文件，样式配置自动内联
+- **Typora-style Editing** — Write HTML, see it rendered live. Click to edit, blur to render.
+- **Visual-first Mode** — Rich-text editing by default (bold, italic, headings, alignment). Click `</>` to switch to source mode.
+- **Smart Paste** — Paste full HTML from Claude / ChatGPT — auto-splits into editable blocks.
+- **AI Snippet Library** — Type `/` to insert 18 AI-pattern components: comparison cards, timelines, tabs, accordions, and more. Add/remove sub-items directly.
+- **Style Presets** — 6 block-level style presets (Modern / Dark / Glass / Colorful, etc.) with custom overrides.
+- **Attribute Panel** — Click any rendered element to visually edit class, id, style, and other attributes.
+- **CDN Resources** — One-click external CSS/JS resource injection.
+- **i18n** — Chinese / English interface toggle.
+- **Export** — Export as a complete HTML file with inline styles.
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%">
+
+**Visual Editing with Toolbar**
+
+<img src="docs/editor.png" alt="Visual editing" width="100%" />
+
+</td>
+<td width="50%">
+
+**Welcome Page**
+
+<img src="docs/welcome.png" alt="Welcome page" width="100%" />
+
+</td>
+</tr>
+</table>
 
 ## Quick Start
 
 ```bash
-# Install dependencies
+git clone https://github.com/uuuyuqi/html-up.git
+cd html-up
 npm install
-
-# Start dev server
 npm run dev
-
-# Build for production
-npm run build
 ```
 
 ## Tech Stack
 
-- **TypeScript** + **Vite**
-- **CodeMirror 6** — 源码编辑器
-- **Native DOM API** — 无框架依赖，轻量高效
-- **CSS Variables** — 主题系统
-
-## Screenshots
-
-### Welcome Page
-![Welcome](docs/welcome.png)
-
-### Visual Editing with Toolbar
-![Editor](docs/editor.png)
-
-### Snippet Library
-![Snippets](docs/snippets.png)
+| Technology | Purpose |
+|---|---|
+| **TypeScript** + **Vite** | Language & build tool |
+| **CodeMirror 6** | Source code editor |
+| **Native DOM API** | No framework dependency, lightweight |
+| **CSS Variables** | Theming system |
 
 ## Project Structure
 
